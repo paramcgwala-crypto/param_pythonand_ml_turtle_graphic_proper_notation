@@ -1,0 +1,7 @@
+Name,Age,City,Salary,Department,Experience,Annual_Salary,Category,Department_Avg,Salary_Rank,Salary_After_Bonus
+Aman,22.0,Delhi,25000,IT,1,300000,Low,26666.666666666668,5.0,30000
+Rahul,25.0,Mumbai,35000,HR,3,420000,High,40000.0,3.0,40000
+Priya,23.0,Delhi,30000,IT,2,360000,Low,26666.666666666668,4.0,35000
+Simran,24.0,Pune,40000,Sales,4,480000,High,40000.0,2.0,45000
+Raj,26.0,Mumbai,45000,HR,5,540000,High,40000.0,1.0,50000
+Aman,22.0,Delhi,25000,IT,1,300000,Low,26666.666666666668,5.0,30000
